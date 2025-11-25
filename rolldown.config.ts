@@ -12,5 +12,11 @@ export default defineConfig({
       file: 'dist/index.cjs'
     }
   ],
-  external: ['react', 'react-dom', '@pixel-puppy/javascript']
+  external: [
+    'react',
+    'react-dom',
+    'react/jsx-runtime',
+    'react/jsx-dev-runtime',
+    '@pixel-puppy/javascript'
+  ]
 })
