@@ -1,6 +1,6 @@
 {
   "name": "@pixel-puppy/react",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official React library for Pixel Puppy - Transform and optimize images with WebP conversion and smart resizing",
   "author": "Christoffer Artmann",
   "keywords": [
